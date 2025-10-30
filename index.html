@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> 
+    <!-- meta tags used to display symbols and character in web page -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="day2.css" rel="stylesheet">
+</head>
+<body>
+    <h3>Attribute</h3>
+    <p>Attributes give additional information they are made with two parts name and value, </p>
+        <a href="#" target="_blank" rel="noopener">click me!!!</a><!--the newly open page cant intract with original page for security -->
+        <a href="#" target="_blank" rel="noreferrer">click me!!</a><!--the link page cant intract and also cant refere with original page for security and privacy -->
+
+        <p>there is two types of links</p>
+        <p>absolute: links other websites which has scheme and domain</p>
+        <a href="https://www.theodinproject.com/lessons/foundations-links-and-images" target="_blank" rel="noreferrer"> click Absolute link</a>
+        <p>relative: link our own websites which has only path </p>
+        <a href="day2.css" target="_blank"> click relative link</a>
+
+        <div>
+          
+  <div class="subsection header">Latest Posts</div>
+  <p id="preview">
+    This is where a preview for a post might go.
+  </p>
+</div>
+<div>
+  <h3>property:value</h3>
+    <ul>
+      <h4>properties</h4>
+        <li><strong>font-family</strong> use double quotion where there is whitespace in font name</li>
+        <li><strong>font-size</strong> dont use any whitespace used in px, em, rem, %</li>
+        <li><strong>font-weight</strong> denotes the boldness of the letter</li>
+        <li><strong>text-align</strong> denotes alignment whether center, right or left</li>
+    </ul>
+</div>
+<div> 
+  <h3>Descendant combinator</h3>
+  <p>This is paragraph 1</p>
+  <section>
+    <p>This is paragraph 2</p>
+  </section>
+</div>
+<p>This is paragraph 3 (outside div)</p>
+
+
+<div id="warning">
+  <h3>specificity</h3>
+    <!-- id selectors> class selectors> type selectors -->
+    <div >name 1</div>
+    <div >name 2</div>
+    <div >name 3</div>
+    <div class="alert">name 4</div>
+    <div class="class">name 5</div>
+    <div id="id">name 6</div>
+</div>
+
+</body>
+
+</html>

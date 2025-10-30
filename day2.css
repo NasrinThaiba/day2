@@ -1,0 +1,38 @@
+.subsection.header {
+  color: red;
+}
+
+.subsection#preview {
+  color: blue;
+}
+#preview{
+    color:blueviolet;
+}
+
+div p {
+  color: blue;
+}
+   
+
+
+.main.subsection {
+  font-size: 12px;
+} 
+
+
+
+.alert {
+  color: red;
+}
+
+.warning {
+  color: yellow;
+}
+
+#alert{
+    color:black;
+}
+
+#warning{
+    color:brown;
+}
